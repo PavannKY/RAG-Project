@@ -1,0 +1,62 @@
+# ============================
+# Backend
+# ============================
+fastapi
+uvicorn[standard]
+python-multipart
+
+# ============================
+# Environment
+# ============================
+python-dotenv
+
+# ============================
+# LangChain
+# ============================
+langchain
+langchain-community
+langchain-core
+langchain-qdrant
+langchain-mistralai
+
+# ============================
+# Vector Database
+# ============================
+qdrant-client
+
+# ============================
+# Embeddings
+# ============================
+sentence-transformers
+torch
+transformers
+
+# ============================
+# PDF
+# ============================
+pymupdf
+pypdf
+
+# ============================
+# YouTube
+# ============================
+yt-dlp
+youtube-transcript-api
+
+# ============================
+# Audio Transcription
+# ============================
+faster-whisper
+
+# ============================
+# Text Processing
+# ============================
+tiktoken
+
+# ============================
+# Utilities
+# ============================
+pydantic
+numpy
+orjson
+requests
